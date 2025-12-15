@@ -1,0 +1,10 @@
+
+{
+  "/auth/login": "/users",                 
+  "/users/:id/ideas": "/ideas?submittedByUserId=:id",
+  "/ideas/:id/comments": "/comments?ideaId=:id",
+  "/ideas/:id/votes": "/votes?ideaId=:id",
+  "/ideas/:id/reviews": "/reviews?ideaId=:id",
+  "/users/:id/notifications": "/notifications?userId=:id",
+  "/categories/:id/ideas": "/ideas?categoryId=:id"
+}
