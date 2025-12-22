@@ -1,52 +1,131 @@
-
 {
   "users": [
-    { "id": 1, "name": "Alice Kumar", "role": "Employee", "email": "alice@corp", "department": "R&D", "status": "Active" },
-    { "id": 2, "name": "Ravi Shah", "role": "Manager", "email": "ravi@corp", "department": "R&D", "status": "Active" },
-    { "id": 3, "name": "Admin User", "role": "Admin", "email": "admin@corp", "department": "Innovation Office", "status": "Active" }
+    {
+      "id": "1",
+      "name": "Alice Kumar",
+      "role": "Employee",
+      "email": "alice@corp",
+      "password": "password123",
+      "department": "IT"
+    },
+    {
+      "id": "2",
+      "name": "Ravi Shah",
+      "role": "Manager",
+      "email": "ravi@corp",
+      "password": "password123",
+      "department": "HR"
+    },
+    {
+      "id": "3",
+      "name": "Admin User",
+      "role": "Admin",
+      "email": "admin@corp",
+      "password": "adminpass",
+      "department": "Sales"
+    }
   ],
   "categories": [
-    { "id": 1, "name": "Process Improvement" },
-    { "id": 2, "name": "Product Innovation" },
-    { "id": 3, "name": "Cost Optimization" }
+    {
+      "id": "1",
+      "name": "Process Improvement"
+    },
+    {
+      "id": "2",
+      "name": "Product Innovation"
+    },
+    {
+      "id": "3",
+      "name": "Cost Optimization"
+    }
   ],
   "ideas": [
     {
-      "id": 101,
+      "id": "101",
       "title": "Automate Code Reviews",
       "description": "Use static analysis + lightweight review bot.",
-      "categoryId": 1,
-      "submittedByUserId": 1,
+      "categoryId": "1",
+      "submittedByUserId": "1",
       "submittedDate": "2025-12-01T10:00:00Z",
-      "status": "UnderReview",
-      "tags": ["automation", "quality"]
+      "status": "UnderReview"
     },
     {
-      "id": 102,
+      "id": "102",
       "title": "New Green Packaging",
       "description": "Eco-friendly materials for shipments.",
-      "categoryId": 2,
-      "submittedByUserId": 1,
+      "categoryId": "2",
+      "submittedByUserId": "1",
       "submittedDate": "2025-12-03T08:30:00Z",
-      "status": "Draft",
-      "tags": ["sustainability"]
+      "status": "Draft"
+    },
+    {
+      "id": "60f8",
+      "title": "AI-based Meeting Notes",
+      "description": "Auto-summary for internal meetings.",
+      "categoryId": "3",
+      "submittedByUserId": "1",
+      "submittedDate": "2025-12-12T11:00:00Z",
+      "status": "Approved"
+    },
+    {
+      "id": "101",
+      "title": "Automate Code Reviews",
+      "description": "Use static analysis + lightweight review bot.",
+      "categoryId": "1",
+      "submittedByUserId": "1",
+      "submittedDate": "2025-12-01T10:00:00Z",
+      "status": "UnderReview"
     }
   ],
   "comments": [
-    { "id": 1001, "ideaId": 101, "userId": 2, "text": "Great idea—consider lint rule coverage.", "createdDate": "2025-12-02T12:00:00Z" },
-    { "id": 1002, "ideaId": 101, "userId": 1, "text": "Will add CI step.", "createdDate": "2025-12-02T13:00:00Z" }
+    {
+      "id": "1001",
+      "ideaId": "101",
+      "userId": "2",
+      "text": "Great idea—consider lint rule coverage.",
+      "createdDate": "2025-12-02T12:00:00Z"
+    },
+    {
+      "id": "1002",
+      "ideaId": "101",
+      "userId": "1",
+      "text": "Will add CI step.",
+      "createdDate": "2025-12-02T13:00:00Z"
+    }
   ],
   "votes": [
-    { "id": 2001, "ideaId": 101, "userId": 1, "voteType": "Upvote" },
-    { "id": 2002, "ideaId": 101, "userId": 2, "voteType": "Upvote" },
-    { "id": 2003, "ideaId": 102, "userId": 2, "voteType": "Downvote" }
+    {
+      "id": "2001",
+      "ideaId": "101",
+      "userId": "1",
+      "voteType": "Upvote"
+    },
+    {
+      "id": "2002",
+      "ideaId": "101",
+      "userId": "2",
+      "voteType": "Upvote"
+    },
+    {
+      "id": "2003",
+      "ideaId": "102",
+      "userId": "2",
+      "voteType": "Downvote"
+    }
   ],
   "reviews": [
-    { "id": 3001, "ideaId": 101, "reviewerId": 2, "feedback": "Proceed to pilot", "decision": "Approve", "reviewDate": "2025-12-05T09:00:00Z" }
+    {
+      "id": "3001",
+      "ideaId": "101",
+      "reviewerId": "2",
+      "feedback": "Proceed to pilot",
+      "decision": "Approve",
+      "reviewDate": "2025-12-05T09:00:00Z"
+    }
   ],
   "reports": [
     {
-      "id": 4001,
+      "id": "4001",
       "scope": "Department",
       "metrics": {
         "ideasSubmitted": 27,
@@ -57,7 +136,21 @@
     }
   ],
   "notifications": [
-    { "id": 5001, "userId": 1, "type": "ReviewDecision", "message": "Idea 101 approved.", "status": "Unread", "createdDate": "2025-12-05T10:15:00Z" },
-    { "id": 5002, "userId": 2, "type": "NewIdea", "message": "New idea submitted by Alice.", "status": "Read", "createdDate": "2025-12-03T09:00:00Z" }
+    {
+      "id": "5001",
+      "userId": "1",
+      "type": "ReviewDecision",
+      "message": "Idea 101 approved.",
+      "status": "Unread",
+      "createdDate": "2025-12-05T10:15:00Z"
+    },
+    {
+      "id": "5002",
+      "userId": "2",
+      "type": "NewIdea",
+      "message": "New idea submitted by Alice.",
+      "status": "Read",
+      "createdDate": "2025-12-03T09:00:00Z"
+    }
   ]
 }

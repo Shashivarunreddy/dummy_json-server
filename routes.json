@@ -1,6 +1,6 @@
 
 {
-  "/auth/login": "/users",                 
+  "/auth/signup": "/users",
   "/users/:id/ideas": "/ideas?submittedByUserId=:id",
   "/ideas/:id/comments": "/comments?ideaId=:id",
   "/ideas/:id/votes": "/votes?ideaId=:id",
